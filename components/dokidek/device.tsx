@@ -37,8 +37,8 @@ export function Device() {
         // Ultra-wide 32:9 display: keep native 2560x720 proportions
         setViewport({ w: SCREEN_W, h: SCREEN_H, scale: Math.min(w / SCREEN_W, h / SCREEN_H) })
       } else {
-        // Standard tablet / desktop (e.g. 1280x800 16:10): fill 100% edge-to-edge with natural ~900px height
-        const vw = Math.max(1440, Math.round(860 * aspect))
+        // Keep the design canvas close to the available width so container-query layouts adapt on tablets.
+        const vw = Math.max(960, Math.round(860 * aspect))
         const vh = Math.round(vw / aspect)
         setViewport({ w: vw, h: vh, scale: w / vw })
       }

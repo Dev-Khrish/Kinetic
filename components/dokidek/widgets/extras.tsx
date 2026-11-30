@@ -119,7 +119,7 @@ export function HomeWidget() {
         </div>
         <div className="grid w-[min(38%,620px)] grid-cols-3 gap-[clamp(8px,0.8cqw,15px)] @max-[1200px]:w-full @max-[1200px]:grid-cols-3 @max-[1200px]:gap-[7px]">
           {shortcuts.map(({ name, icon: Icon, color, widget }) => (
-            <div key={name} className={cn('group/tile relative aspect-[1.18/1]', widget === 'deck' && deckWide && 'col-span-2 aspect-[2.4/1]')}>
+            <div key={name} className={cn('group/tile relative aspect-[1.18/1] @max-[1200px]:aspect-[2.4/1] @max-[600px]:aspect-[1.18/1]', widget === 'deck' && deckWide && 'col-span-2 aspect-[2.4/1]')}>
               <button
                 type="button"
                 onClick={() => {

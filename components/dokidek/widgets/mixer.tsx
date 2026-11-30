@@ -87,7 +87,7 @@ function Meter({
       }}
       onPointerMove={(e) => dragging.current && update(e)}
       onPointerUp={() => (dragging.current = false)}
-      className="group relative h-[52px] min-w-[70px] flex-1 cursor-pointer touch-none rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-white/70"
+      className="group relative h-[52px] min-w-[70px] flex-1 cursor-pointer touch-none rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-white/70 @max-[1200px]:col-start-2 @max-[1200px]:row-start-2 @max-[1200px]:h-[42px] @max-[1200px]:min-w-0 @max-[1200px]:w-full @max-[1200px]:flex-none"
     >
       <div className="absolute inset-x-0 top-[10px] h-[40px]" style={{ WebkitMaskImage: BARS_MASK, maskImage: BARS_MASK }}>
         <div className="absolute inset-0 bg-white/[0.09]" />
@@ -298,11 +298,11 @@ export function MixerWidget() {
           const Icon = c.icon
           const level = c.muted ? 0 : Math.min(c.volume, Math.max(c.peak, c.volume * 0.15))
           return (
-            <div key={c.key} className="flex min-h-[66px] min-w-0 items-center gap-[12px] rounded-[16px] border border-white/[0.045] bg-white/[0.025] px-[12px] py-[8px]">
-              <span className="flex size-[48px] shrink-0 items-center justify-center rounded-[14px] bg-white/[0.055] [&_svg]:size-[22px]" style={{ color: c.color }}>
+            <div key={c.key} className="grid min-h-[66px] min-w-0 grid-cols-[48px_132px_minmax(70px,1fr)_36px_42px] items-center gap-[12px] rounded-[16px] border border-white/[0.045] bg-white/[0.025] px-[12px] py-[8px] @max-[1200px]:min-h-[84px] @max-[1200px]:grid-cols-[36px_minmax(0,1fr)_32px] @max-[1200px]:gap-x-2 @max-[1200px]:gap-y-0 @max-[1200px]:px-2 @max-[1200px]:py-1">
+              <span className="flex size-[48px] shrink-0 items-center justify-center rounded-[14px] bg-white/[0.055] [&_svg]:size-[22px] @max-[1200px]:size-9 @max-[1200px]:rounded-xl" style={{ color: c.color }}>
                 <Icon />
               </span>
-              <div className="w-[132px] shrink-0">
+              <div className="w-[132px] min-w-0 shrink-0 @max-[1200px]:w-auto @max-[1200px]:self-end">
                 <div className="truncate text-[19px] font-bold leading-none">{c.name}</div>
                 <div className="mt-[5px] truncate text-[12px] leading-none text-white/40">{c.muted ? 'Muted' : c.sub}</div>
               </div>
@@ -312,11 +312,11 @@ export function MixerWidget() {
                 aria-label={`${c.muted ? 'Unmute' : 'Mute'} ${c.name}`}
                 aria-pressed={c.muted}
                 onClick={() => toggleMute(c.key, !c.muted)}
-                className="flex size-[36px] shrink-0 items-center justify-center rounded-full text-white/45 transition-colors hover:bg-white/[0.08] hover:text-white aria-pressed:text-[#f0807a]"
+                className="flex size-[36px] shrink-0 items-center justify-center rounded-full text-white/45 transition-colors hover:bg-white/[0.08] hover:text-white aria-pressed:text-[#f0807a] @max-[1200px]:col-start-3 @max-[1200px]:row-start-1 @max-[1200px]:size-8"
               >
                 {c.muted ? <VolumeX className="size-[16px]" /> : <Volume2 className="size-[16px]" />}
               </button>
-              <div className="w-[42px] shrink-0 text-right text-[18px] font-semibold tabular-nums text-white/80">{c.volume}</div>
+              <div className="w-[42px] shrink-0 text-right text-[18px] font-semibold tabular-nums text-white/80 @max-[1200px]:col-start-3 @max-[1200px]:row-start-2 @max-[1200px]:w-8 @max-[1200px]:text-[12px]">{c.volume}</div>
             </div>
           )
         })}

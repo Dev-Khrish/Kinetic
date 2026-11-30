@@ -50,7 +50,7 @@ export function Widget({
     <section
       style={style}
       className={cn(
-        '@container relative h-full min-w-0 overflow-hidden rounded-[28px] border border-white/[0.09] bg-[linear-gradient(145deg,rgba(25,28,35,0.98),rgba(15,17,22,0.98))] text-white shadow-[0_24px_70px_rgba(0,0,0,0.28)] ring-1 ring-inset ring-white/[0.025]',
+        '@container relative h-full min-w-0 overflow-hidden rounded-[24px] border border-white/[0.085] bg-[linear-gradient(145deg,rgba(25,29,36,0.98),rgba(14,17,22,0.99))] text-white shadow-[0_18px_52px_rgba(0,0,0,0.24)] ring-1 ring-inset ring-white/[0.025]',
         className,
       )}
     >
@@ -73,16 +73,16 @@ export function WidgetHeader({
   dot?: boolean
 }) {
   return (
-    <header className="flex items-center gap-[18px]">
-      <div className="flex size-[52px] shrink-0 items-center justify-center rounded-full bg-white/[0.045] text-white/55 [&_svg]:size-[24px]">
+    <header className="flex items-center gap-[14px]">
+      <div className="flex size-[46px] shrink-0 items-center justify-center rounded-[15px] border border-white/[0.07] bg-white/[0.045] text-white/65 [&_svg]:size-[21px]">
         {icon}
       </div>
       <div className="min-w-0 flex-1">
-        <div className="flex items-center gap-[7px] text-[12px] font-medium uppercase leading-none tracking-[0.2em] text-white/40">
-          {dot && <span className="size-[8px] rounded-full bg-white/35" />}
+        <div className="flex items-center gap-[7px] text-[10px] font-semibold uppercase leading-none tracking-[0.16em] text-white/45">
+          {dot && <span className="size-[7px] rounded-full bg-[#58d9c2]" />}
           {label}
         </div>
-        <div className="mt-[7px] truncate text-[26px] font-bold leading-none tracking-[-0.01em]">{title}</div>
+        <div className="mt-[7px] truncate text-[22px] font-semibold leading-none tracking-[-0.02em]">{title}</div>
       </div>
       {right}
     </header>
