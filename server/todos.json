@@ -1,0 +1,110 @@
+{
+  "version": 63,
+  "updatedAt": 1796030367818,
+  "lists": [
+    {
+      "name": "Inbox",
+      "color": "#2fc4a8"
+    },
+    {
+      "name": "Stream",
+      "color": "#4d7bff"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1796030309886,
+      "title": "tumorrow idfk",
+      "list": "Inbox",
+      "bucket": "today",
+      "done": true,
+      "high": false,
+      "createdAt": 1796030309886,
+      "deleted": false
+    },
+    {
+      "id": 1796030302876,
+      "title": "shit",
+      "list": "Stream",
+      "bucket": "today",
+      "done": true,
+      "high": false,
+      "createdAt": 1796030302876,
+      "deleted": false
+    },
+    {
+      "id": 1796030295434,
+      "title": "fuck",
+      "list": "Inbox",
+      "bucket": "today",
+      "done": true,
+      "high": true,
+      "createdAt": 1796030295434,
+      "deleted": false
+    },
+    {
+      "id": 1796030286459,
+      "title": "do someshit today",
+      "list": "Inbox",
+      "bucket": "today",
+      "done": true,
+      "high": false,
+      "createdAt": 1796030286459,
+      "deleted": false
+    },
+    {
+      "id": 1796030276774,
+      "title": "do someshit today",
+      "list": "Inbox",
+      "bucket": "upcoming",
+      "done": false,
+      "high": false,
+      "createdAt": 1796030276774
+    },
+    {
+      "id": 1,
+      "title": "Reply to the sponsor email",
+      "list": "Inbox",
+      "bucket": "today",
+      "done": true,
+      "createdAt": 1796030114321,
+      "deleted": false
+    },
+    {
+      "id": 2,
+      "title": "Post the clip to Instagram",
+      "list": "Stream",
+      "bucket": "today",
+      "done": true,
+      "createdAt": 1796030124321,
+      "deleted": false
+    },
+    {
+      "id": 3,
+      "title": "Order a new mic arm",
+      "list": "Inbox",
+      "bucket": "upcoming",
+      "dueLabel": "This week",
+      "done": false,
+      "createdAt": 1796030134321
+    },
+    {
+      "id": 4,
+      "title": "Gym at 7:30",
+      "list": "Inbox",
+      "bucket": "today",
+      "done": true,
+      "createdAt": 1796030144321,
+      "deleted": false
+    },
+    {
+      "id": 5,
+      "title": "Edit Friday's stream highlights",
+      "list": "Stream",
+      "bucket": "today",
+      "done": true,
+      "createdAt": 1796030104321,
+      "deleted": false
+    }
+  ]
+}

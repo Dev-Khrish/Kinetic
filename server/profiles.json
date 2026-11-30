@@ -1,0 +1,42 @@
+{
+  "default": {
+    "version": 380,
+    "updatedAt": 1796034412313,
+    "state": {
+      "homeScreen": false,
+      "layout": "full",
+      "columnWeights": [
+        1
+      ],
+      "slots": [
+        "hackernews",
+        null,
+        null,
+        "deck",
+        "clock"
+      ],
+      "activeSlot": 0,
+      "displayMode": false,
+      "wallpaper": "earth",
+      "masterVolume": 68,
+      "obsScene": "Just Chatting",
+      "micMuted": false,
+      "live": true,
+      "recording": false,
+      "nightLight": false,
+      "bluetooth": true,
+      "wifi": true,
+      "headset": true,
+      "gameMode": false,
+      "location": "vadodara",
+      "timezone": "Asia/Kolkata",
+      "cryptoCurrency": "inr",
+      "cryptoCoins": [
+        "bitcoin",
+        "dogecoin"
+      ],
+      "timeFormat": "12h",
+      "lyricsVisible": true
+    }
+  }
+}
