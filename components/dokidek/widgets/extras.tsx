@@ -88,38 +88,38 @@ export function HomeWidget() {
     { name: 'News', icon: AlignLeft, color: '#ff884d', widget: 'hackernews' as const },
   ]
   return (
-    <Widget className="relative flex flex-col justify-between !border-0 !bg-[#11131a] p-[clamp(18px,2.2cqw,48px)] @max-[1200px]:p-[14px]">
+    <Widget className="relative flex flex-col justify-between !border-0 !bg-[#10131a] p-[clamp(20px,2.4cqw,52px)] @max-[1200px]:p-[14px]">
       <div className="absolute inset-0">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={wallpaper === 'aurora' ? '/dk/aurora-backdrop.png' : '/dk/earth.jpg'} alt="" className="size-full object-cover" />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#090b12]/85 via-[#090b12]/20 to-[#090b12]/70" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#08090d]/75 via-transparent to-black/20" />
+        <div className="absolute inset-0 bg-[linear-gradient(110deg,rgba(7,12,19,0.9)_0%,rgba(7,12,19,0.48)_48%,rgba(7,12,19,0.78)_100%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_18%_58%,rgba(52,188,166,0.2),transparent_45%)]" />
       </div>
       <div className="relative z-10 flex items-center justify-between @max-[1200px]:min-h-[28px]">
-        <div className="flex items-center gap-[10px] text-[clamp(12px,0.8cqw,18px)] font-semibold tracking-[0.12em] text-white/80 @max-[1200px]:gap-[7px] @max-[1200px]:text-[11px]">
-          <span className="size-[9px] rounded-full bg-[#46d4bb] shadow-[0_0_16px_#46d4bb]" /> KINETIC <span className="font-normal tracking-normal text-white/45">· Ambient mode</span>
+        <div className="flex items-center gap-[10px] text-[clamp(12px,0.8cqw,18px)] font-semibold tracking-[0.12em] text-white/90 @max-[1200px]:gap-[7px] @max-[1200px]:text-[11px]">
+          <span className="size-[8px] rounded-full bg-[#59e1c6] shadow-[0_0_18px_rgba(89,225,198,0.8)]" /> KINETIC <span className="font-normal tracking-normal text-white/55">/ Ambient</span>
         </div>
-        <div className="flex gap-[8px] rounded-full border border-white/10 bg-black/25 p-[5px] backdrop-blur-xl @max-[1200px]:hidden">
-          <button type="button" onClick={() => set({ homeScreen: true })} className="rounded-full bg-[#46d4bb] px-[18px] py-[9px] text-[13px] font-bold text-[#071c18]">Home</button>
-          <button type="button" onClick={() => set({ homeScreen: false, controlCentre: false })} className="rounded-full px-[18px] py-[9px] text-[13px] font-semibold text-white/80 transition-colors hover:bg-white/10">Widgets</button>
-          <button type="button" onClick={() => set({ wallpaper: wallpaper === 'aurora' ? 'earth' : 'aurora' })} className="rounded-full px-[18px] py-[9px] text-[13px] font-semibold text-white/80 transition-colors hover:bg-white/10">Wallpaper</button>
-          <button type="button" onClick={() => { set({ controlCentreSection: 'settings' }); openControlCentre() }} className="rounded-full px-[18px] py-[9px] text-[13px] font-semibold text-white/80 transition-colors hover:bg-white/10">Settings</button>
+        <div className="flex gap-[5px] rounded-full border border-white/10 bg-black/25 p-[4px] backdrop-blur-xl @max-[1200px]:hidden">
+          <button type="button" onClick={() => set({ homeScreen: true })} className="rounded-full bg-[#51ddc1] px-[17px] py-[9px] text-[13px] font-bold text-[#071c18]">Home</button>
+          <button type="button" onClick={() => set({ homeScreen: false, controlCentre: false })} className="rounded-full px-[17px] py-[9px] text-[13px] font-semibold text-white/75 transition-colors hover:bg-white/10">Widgets</button>
+          <button type="button" onClick={() => set({ wallpaper: wallpaper === 'aurora' ? 'earth' : 'aurora' })} className="rounded-full px-[17px] py-[9px] text-[13px] font-semibold text-white/75 transition-colors hover:bg-white/10">Wallpaper</button>
+          <button type="button" onClick={() => { set({ controlCentreSection: 'settings' }); openControlCentre() }} className="rounded-full px-[17px] py-[9px] text-[13px] font-semibold text-white/75 transition-colors hover:bg-white/10">Settings</button>
         </div>
-        <div className="flex items-center gap-[8px] rounded-full border border-white/10 bg-black/25 px-[14px] py-[9px] text-[12px] text-white/70 backdrop-blur-xl @max-[1200px]:hidden"><span className="size-[7px] rounded-full bg-[#46d4bb]" /> All systems ready</div>
+        <div className="flex items-center gap-[8px] rounded-full border border-white/10 bg-black/25 px-[13px] py-[8px] text-[11px] font-medium text-white/75 backdrop-blur-xl @max-[1200px]:hidden"><span className="size-[7px] rounded-full bg-[#59e1c6] shadow-[0_0_12px_rgba(89,225,198,0.6)]" /> System ready</div>
       </div>
-      <div className="relative z-10 flex min-h-0 flex-1 items-center justify-between gap-8 px-[3%] @max-[1200px]:flex-col @max-[1200px]:justify-center @max-[1200px]:gap-[12px] @max-[1200px]:px-0 @max-[1200px]:py-[10px]">
+      <div className="relative z-10 flex min-h-0 flex-1 items-center justify-between gap-10 px-[3%] @max-[1200px]:flex-col @max-[1200px]:justify-center @max-[1200px]:gap-[14px] @max-[1200px]:px-0 @max-[1200px]:py-[8px]">
         <div className="max-w-[58%] @max-[1200px]:max-w-full @max-[1200px]:shrink-0">
-          <div className="text-[clamp(14px,1.1cqw,25px)] font-medium tracking-[0.04em] text-white/80">{date}</div>
-          <div className="dk-mono mt-[6px] text-[clamp(78px,11cqw,250px)] font-medium leading-[0.88] tracking-[-0.09em] text-white drop-shadow-[0_8px_35px_rgba(0,0,0,0.4)]">{time}</div>
-          <div className="mt-[22px] flex items-center gap-[14px] text-[clamp(12px,0.9cqw,20px)] text-white/60">
-            <CloudSun className="size-[22px] text-[#f2ca77]" />
-            {weather ? `${weather.condition} · ${weather.temp}° · ${weather.place}` : 'Clear skies · 18° · Your space is ready'}
+          <div className="text-[clamp(14px,1.05cqw,24px)] font-medium tracking-[0.015em] text-white/75">{date}</div>
+          <div className="dk-mono mt-[8px] text-[clamp(68px,10.4cqw,236px)] font-medium leading-[0.88] tracking-[-0.085em] text-white drop-shadow-[0_8px_35px_rgba(0,0,0,0.45)] @max-[1200px]:mt-[5px] @max-[1200px]:text-[clamp(62px,17vw,96px)]">{time}</div>
+          <div className="mt-[20px] flex items-center gap-[11px] text-[clamp(12px,0.85cqw,19px)] text-white/75 @max-[1200px]:mt-[11px] @max-[1200px]:text-[12px]">
+            <span className="flex size-[32px] items-center justify-center rounded-full border border-white/10 bg-white/[0.08] @max-[1200px]:size-[28px]"><CloudSun className="size-[18px] text-[#f2ca77]" /></span>
+            {weather ? `${weather.condition} · ${weather.temp}° · ${weather.place}` : 'Weather · Your space is ready'}
           </div>
-          <button type="button" onClick={openControlCentre} className="mt-[30px] rounded-full border border-white/20 bg-white/10 px-[22px] py-[12px] text-[14px] font-semibold text-white backdrop-blur-lg transition hover:bg-white/20 @max-[1200px]:mt-[12px] @max-[1200px]:px-[16px] @max-[1200px]:py-[9px]">Open control centre <ArrowUpRight className="ml-2 inline size-4" /></button>
+          <button type="button" onClick={openControlCentre} className="mt-[28px] rounded-full border border-white/15 bg-white/[0.1] px-[19px] py-[11px] text-[13px] font-semibold text-white backdrop-blur-lg transition hover:border-white/25 hover:bg-white/[0.16] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#59e1c6] @max-[1200px]:mt-[12px] @max-[1200px]:px-[15px] @max-[1200px]:py-[8px]">Open control centre <ArrowUpRight className="ml-1.5 inline size-4" /></button>
         </div>
-        <div className="grid w-[min(38%,620px)] grid-cols-4 grid-rows-3 gap-[clamp(8px,0.9cqw,18px)] @max-[1200px]:w-full @max-[1200px]:grid-cols-3 @max-[1200px]:grid-rows-3 @max-[1200px]:gap-[8px]">
+        <div className="grid w-[min(38%,620px)] grid-cols-3 gap-[clamp(8px,0.8cqw,15px)] @max-[1200px]:w-full @max-[1200px]:grid-cols-3 @max-[1200px]:gap-[7px]">
           {shortcuts.map(({ name, icon: Icon, color, widget }) => (
-            <div key={name} className={cn('group/tile relative aspect-square', widget === 'deck' && deckWide && 'col-span-2 aspect-[2/1]')}>
+            <div key={name} className={cn('group/tile relative aspect-[1.18/1]', widget === 'deck' && deckWide && 'col-span-2 aspect-[2.4/1]')}>
               <button
                 type="button"
                 onClick={() => {
@@ -133,10 +133,10 @@ export function HomeWidget() {
                     set({ homeScreen: false, slots: nextSlots, activeSlot: 0 })
                   }
                 }}
-                className="flex size-full flex-col items-center justify-center gap-[12px] rounded-[22px] border border-white/10 bg-black/25 text-white/75 shadow-xl backdrop-blur-xl transition duration-300 hover:-translate-y-1 hover:border-white/25 hover:bg-black/40"
+                className="flex size-full flex-col items-center justify-center gap-[clamp(5px,0.65cqw,12px)] rounded-[20px] border border-white/[0.13] bg-black/25 text-white/85 shadow-[0_14px_35px_rgba(0,0,0,0.14)] backdrop-blur-xl transition duration-300 hover:-translate-y-0.5 hover:border-white/25 hover:bg-black/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#59e1c6] @max-[1200px]:rounded-[15px] @max-[1200px]:gap-[5px]"
               >
-                <Icon className="size-[clamp(22px,2.3cqw,48px)]" style={{ color }} />
-                <span className="text-[clamp(10px,0.7cqw,16px)] font-semibold">{name}</span>
+                <Icon className="size-[clamp(20px,2cqw,40px)] @max-[1200px]:size-[20px]" style={{ color }} />
+                <span className="text-[clamp(10px,0.68cqw,15px)] font-semibold @max-[1200px]:text-[10px]">{name}</span>
               </button>
               {widget === 'deck' && (
                 <button
@@ -153,7 +153,7 @@ export function HomeWidget() {
           ))}
         </div>
       </div>
-      <div className="relative z-10 flex items-center justify-between text-[12px] text-white/45 @max-[1200px]:hidden"><span>Swipe down anywhere to open your control centre</span><span>Ambient display <span className="mx-2 text-white/20">/</span> {now?.toLocaleDateString([], { month: 'short', day: 'numeric', year: 'numeric' })}</span></div>
+      <div className="relative z-10 flex items-center justify-between text-[11px] text-white/55 @max-[1200px]:hidden"><span>Swipe down anywhere to open Control Centre</span><span>Ambient display <span className="mx-2 text-white/25">/</span> {now?.toLocaleDateString([], { month: 'short', day: 'numeric', year: 'numeric' })}</span></div>
     </Widget>
   )
 }

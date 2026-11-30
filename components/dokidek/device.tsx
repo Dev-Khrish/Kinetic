@@ -125,7 +125,7 @@ export function Device() {
                       </button>
                     )}
                   </div>
-                  <nav aria-label="Device navigation" className="mt-[10px] flex h-[60px] shrink-0 gap-[6px] rounded-[20px] border border-white/[0.08] bg-[#111217]/95 p-[5px] shadow-xl backdrop-blur-xl">
+                  <nav aria-label="Device navigation" className="mt-[10px] flex h-[60px] shrink-0 gap-[6px] rounded-[20px] border border-white/[0.11] bg-[#11141a]/95 p-[5px] shadow-[0_12px_35px_rgba(0,0,0,0.35)] backdrop-blur-2xl">
                     <button
                       type="button"
                       aria-label="Home"

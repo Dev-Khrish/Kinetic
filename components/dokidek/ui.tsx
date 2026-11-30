@@ -50,7 +50,7 @@ export function Widget({
     <section
       style={style}
       className={cn(
-        '@container relative h-full min-w-0 overflow-hidden rounded-[28px] border border-white/[0.045] bg-[#14151a] text-white',
+        '@container relative h-full min-w-0 overflow-hidden rounded-[28px] border border-white/[0.09] bg-[linear-gradient(145deg,rgba(25,28,35,0.98),rgba(15,17,22,0.98))] text-white shadow-[0_24px_70px_rgba(0,0,0,0.28)] ring-1 ring-inset ring-white/[0.025]',
         className,
       )}
     >

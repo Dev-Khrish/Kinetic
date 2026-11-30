@@ -7,9 +7,9 @@ const mono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-mono-dk' })
 const serif = Fraunces({ subsets: ['latin'], variable: '--font-serif-dk' })
 
 export const metadata: Metadata = {
-  title: 'KINETIC - Control Panel',
+  title: 'KINETIC — Your creator control room',
   description:
-    'KINETIC touch deck control panel: OBS, Twitch chat, live Windows audio mixer, stream deck, Spotify, to-do, crypto & Control Centre.',
+    'A flexible, beautifully responsive control room for streaming, audio, music, productivity and your everyday setup.',
   appleWebApp: {
     capable: true,
     statusBarStyle: 'black-translucent',

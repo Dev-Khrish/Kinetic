@@ -165,12 +165,25 @@
 /* DOKIDEK device */
 html,
 body {
-  background: #05060a;
+  background: #080a0e;
   min-height: 100%;
 }
 
 body {
   font-family: var(--font-inter), system-ui, sans-serif;
+  font-feature-settings: 'ss01' on;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid #59e1c6;
+  outline-offset: 3px;
+}
+
+::selection {
+  background: rgba(89, 225, 198, 0.28);
+  color: #fff;
 }
 
 .dk-mono {

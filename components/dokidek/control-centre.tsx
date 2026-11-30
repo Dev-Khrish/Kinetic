@@ -136,7 +136,7 @@ export function ControlCentre() {
         onDragEnd={() => { setDraggingWidget(null); setDropTarget(null) }}
         onClick={() => d.placeWidget(id)}
         className={cn(
-          'flex h-[101px] w-[259px] shrink-0 items-center gap-[16px] rounded-[22px] border px-[22px] text-left text-[24px] font-bold transition-all active:bg-white/10',
+          'flex h-[101px] w-[259px] shrink-0 items-center gap-[16px] rounded-[22px] border px-[22px] text-left text-[24px] font-bold transition-all active:bg-white/10 @max-[1200px]:h-[82px] @max-[1200px]:w-full @max-[1200px]:gap-[10px] @max-[1200px]:rounded-[18px] @max-[1200px]:px-[14px] @max-[1200px]:text-[17px]',
           selected ? 'border-[#2aa38d] bg-[#0f2a27]' : 'border-white/[0.06] bg-[#121317]',
           draggingWidget === id && 'scale-[0.96] opacity-40',
         )}
@@ -186,8 +186,12 @@ export function ControlCentre() {
         if (panelTouchStart.current !== null && panelTouchStart.current - event.clientY > 40) d.closeControlCentre()
         panelTouchStart.current = null
       }}
-      className="absolute inset-0 z-40 flex flex-col bg-[#0b0c0f] px-[39px] pb-[30px] pt-[22px] text-white transition-transform duration-[700ms] ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform @max-[1200px]:px-[12px] @max-[1200px]:pb-[max(12px,env(safe-area-inset-bottom))] @max-[1200px]:pt-[max(20px,env(safe-area-inset-top))]"
-      style={{ transform: d.controlCentre ? 'translateY(0)' : 'translateY(-102%)' }}
+      className="absolute inset-0 z-40 flex flex-col px-[clamp(18px,3vw,44px)] pb-[24px] pt-[22px] text-white transition-transform duration-[500ms] ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform @max-[1200px]:px-[12px] @max-[1200px]:pb-[max(12px,env(safe-area-inset-bottom))] @max-[1200px]:pt-[max(20px,env(safe-area-inset-top))]"
+      style={{
+        backgroundColor: '#090c12',
+        backgroundImage: 'radial-gradient(ellipse at 12% 0%, rgba(47,130,117,0.14), transparent 35%)',
+        transform: d.controlCentre ? 'translateY(0)' : 'translateY(-102%)',
+      }}
       aria-hidden={!d.controlCentre}
       inert={!d.controlCentre}
     >
@@ -200,10 +204,10 @@ export function ControlCentre() {
         <span className="mt-[5px] block h-[6px] w-[130px] rounded-full bg-white/45 transition-colors hover:bg-white/80" />
       </button>
       <header className="relative flex h-[54px] items-center justify-between rounded-[18px] border border-white/[0.07] bg-white/[0.035] px-[18px] text-white/65 @max-[1200px]:h-auto @max-[1200px]:min-h-[54px] @max-[1200px]:gap-[6px] @max-[1200px]:px-[10px] @max-[1200px]:py-[6px]">
-        <div className="flex items-center gap-[10px] px-[12px] text-[15px] font-semibold @max-[1200px]:min-w-0 @max-[1200px]:gap-[6px] @max-[1200px]:px-0 @max-[1200px]:text-[13px]">
+        <div className="flex items-center gap-[10px] px-[12px] text-[15px] font-semibold @max-[1200px]:min-w-0 @max-[1200px]:flex-1 @max-[1200px]:flex-wrap @max-[1200px]:gap-[6px] @max-[1200px]:px-0 @max-[1200px]:text-[13px]">
           <GripVertical className="size-[18px] rotate-90 text-[#46d4bb]" />
           <span className="whitespace-nowrap">Control Centre</span>
-          <div className="ml-[8px] flex rounded-full bg-white/[0.05] p-[3px]" role="tablist" aria-label="Control Centre sections">
+          <div className="ml-[8px] flex rounded-full bg-white/[0.05] p-[3px] @max-[1200px]:ml-0 @max-[1200px]:basis-full @max-[1200px]:justify-center" role="tablist" aria-label="Control Centre sections">
             <button type="button" role="tab" aria-selected={section === 'widgets'} onClick={() => d.set({ controlCentreSection: 'widgets' })} className={cn('rounded-full px-[12px] py-[6px] text-[12px] transition-colors', section === 'widgets' ? 'bg-white/10 text-white' : 'text-white/45')}>Widgets</button>
             <button type="button" role="tab" aria-selected={section === 'settings'} onClick={() => d.set({ controlCentreSection: 'settings' })} className={cn('flex items-center gap-[6px] rounded-full px-[12px] py-[6px] text-[12px] transition-colors', section === 'settings' ? 'bg-white/10 text-white' : 'text-white/45')}><Settings2 className="size-[13px]" /> Settings</button>
           </div>
@@ -387,8 +391,8 @@ export function ControlCentre() {
             </div>
           </div>
 
-          <div className="dk-noscroll mt-[12px] flex min-h-0 flex-1 items-center overflow-x-auto overflow-y-hidden pb-[2px] @max-[1200px]:min-h-[320px] @max-[1200px]:flex-none">
-            <div className="grid shrink-0 grid-flow-col grid-rows-3 content-center gap-[12px]" style={{ gridAutoColumns: '259px' }}>
+          <div className="dk-noscroll mt-[12px] flex min-h-0 flex-1 items-center overflow-x-auto overflow-y-hidden pb-[2px] @max-[1200px]:block @max-[1200px]:min-h-0 @max-[1200px]:flex-none @max-[1200px]:overflow-visible">
+            <div className="grid shrink-0 grid-flow-col grid-rows-3 content-center gap-[12px] @max-[1200px]:w-full @max-[1200px]:grid-flow-row @max-[1200px]:grid-cols-2 @max-[1200px]:grid-rows-none @max-[1200px]:content-start @max-[1200px]:gap-[8px]" style={{ gridAutoColumns: '259px' }}>
               {gallery.map(widgetCard)}
             </div>
           </div>
